@@ -1,14 +1,22 @@
-# Table of Contents
 1. [What is OLX?](#What-is-OLX?)
-2. [How to create an account?](#How-to-create-an-account?]
+2. [How to create an OLX account?](#How-to-create-an-OLX-account?]
 3. [How to add an offer?](#How-to-add-an-offer?)
 4. [How to buy things?](#How-to-buy-things?)
 
 # What is OLX?
 OLX is a buying and selling platform founded in 2006 and nowadays operating in more than 40 countries worldwide. This online market place enables you to add offers for free and find products in a variety of categories.
-## How to create an account?
-### How to add an offer?
-#### How to buy things?
+## How to create an OLX account?
+Log in by using Facebook, Apple or Google or create your account by giving your e-mail address and password.
+## How to add an offer?
+1. In the **__Toolbar__**, click **Add your ad**.
+2. Give the title of your product or service. Be as much specific as possible.
+3. Choose one of the categories from the drop-down list.
+![image](https://github.com/ewapajak17/Writing1/assets/144762179/bc357d85-3e9c-42d5-938d-f692d0e7c3a1)
+
+
+
+
+## How to buy things?
 
 | Click | Edit | Save|
 | --- | --- | --- |

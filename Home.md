@@ -1,13 +1,14 @@
 # Table of Contents
-1. [What it is](#What-it-is)
-2. [How to do it](#How-to-do-it)
-3. [What you need](#What-you-need)
+1. [What is OLX?](#What-is-OLX?)
+2. [How to create an account?](#How-to-create-an-account?]
+3. [How to add an offer?](#How-to-add-an-offer?)
+4. [How to buy things?](#How-to-buy-things?)
 
-# What it is
-
-## How to do it
-
-### What you need
+# What is OLX?
+OLX is a buying and selling platform founded in 2006 and nowadays operating in more than 40 countries worldwide. This online market place enables you to add offers for free and find products in a variety of categories.
+## How to create an account?
+### How to add an offer?
+#### How to buy things?
 
 | Click | Edit | Save|
 | --- | --- | --- |

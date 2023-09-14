@@ -1,5 +1,5 @@
 1. [What is OLX?](#What-is-OLX?)
-2. [How to create an OLX account?](#How-to-create-an-OLX-account?]
+2. [How to create an OLX account?](#How-to-create-an-OLX-account?)
 3. [How to add an offer?](#How-to-add-an-offer?)
 4. [How to buy things?](#How-to-buy-things?)
 

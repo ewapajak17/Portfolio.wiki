@@ -8,12 +8,14 @@ OLX is a buying and selling platform founded in 2006 and nowadays operating in m
 ## How to create an OLX account?
 Log in by using Facebook, Apple or Google or create your account by giving your e-mail address and password.
 ## How to add an offer?
-1. In the **__Toolbar__**, click **Add your ad**.
+1. In the **__Toolbar__**, click on **Add your ad**.
 2. Give the title of your product or service. Be as much specific as possible.
 3. Choose one of the categories from the drop-down list.
 ![image](https://github.com/ewapajak17/Writing1/assets/144762179/bc357d85-3e9c-42d5-938d-f692d0e7c3a1)
-
-
+4. Add photos by clicking on the **Add a photo** box.
+5. In the **Description** describe your products with at least 32 characters.
+6. Give your location and telephone number.
+7. 
 
 
 ## How to buy things?

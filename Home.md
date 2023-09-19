@@ -27,7 +27,7 @@ Log in by using Facebook, Apple or Google or create your account by giving your 
 
 ![image](https://github.com/ewapajak17/Writing1/assets/144762179/5308b03d-2624-43d9-ab15-656efda25910)
 
-13. Your add has been added. Click **Zobacz swoje ogłoszenie** to view your add.
+13. Your add has been added. Click **Zobacz aktywne ogłoszenia** to view your adds.
 
 ![image](https://github.com/ewapajak17/Writing1/assets/144762179/0f1c0369-c16b-45eb-a36a-fe3944592c39)
 

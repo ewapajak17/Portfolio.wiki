@@ -37,6 +37,24 @@ Log in by using Facebook, Apple or Google or create your account by giving your 
 
 ## How to buy things?
 
-1. Write the name of the product you want to buy in the search field with a magnifying glass icon. Fill in the field with a location icon and press **Search**.
-2. 
+1. Write the name of the product you want to buy in the search field with a magnifying glass icon.
+2. Fill in the field with a location icon and press **Search**.
+3. Look at the photos and read the description of the product.
+4. Click **Wyślij wiadomość** if you want to ask questions about the product.
+5. The chat window will appear. Write your question and press **Enter** on your keyboard.
+6. Click **Kup** button on the right if you want to buy the product.
+5. You will see two options of purchase: with an OLX shipment and without an OLX shipment.
+
+![image](https://github.com/ewapajak17/Writing1/assets/144762179/bbf0a77d-160d-4474-9633-352bcc8568f8)
+
+6. Choose the option with the OLX shipment if you want the product to be sent to you.
+7. Choose the option without an OLX shipment if you want to collect the item personally.
+7. When you click the option with the OLX shipment, you will see two delivery options: **Orlen Paczka** and **Paczkomat InPost**.
+8. Check either of them and fill in your personal details below such as: first name, last name, e-mail address and telephone number.
+9. Click **Dalej** and the window will appear with the collection point. Click the pen icon on the right and choose the collection point from the map.
+10. Check your details appearing on the screen and, if correct, click **Zamawiam i płacę**.
+11. You will be redirected to the PayU service and after choosing your bank, make the money transfer.
+12. When the money transfer is completed, you may view the status of your purchase on the main page by hovering over **Moje konto** tab and choosing **Twoje przesyłki** from the drop-down list.
+
+
 

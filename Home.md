@@ -12,7 +12,7 @@ Log in by using Facebook, Apple or Google or create your account by giving your 
 2. Give the title of your product or service. Be as much specific as possible.
 3. Choose one of the categories from the drop-down list.
 ![image](https://github.com/ewapajak17/Writing1/assets/144762179/bc357d85-3e9c-42d5-938d-f692d0e7c3a1)
-4. Click the **Dodaj zdjęcie** box and choose your photo(s) from your computer. You may add up to 8 photos depicting your product.
+4. Click **Dodaj zdjęcie** box and choose your photo(s) from your computer. You may add up to 8 photos depicting your product.
 5. In the **Opis** describe your product with at least 32 characters (descibe its main features).
 6. Click one of the options: **Cena**, **Za darmo** or **Zamienię**.
 7. If you choose **Cena**, put your price in Polish zloty in an empty box.
@@ -48,9 +48,9 @@ Log in by using Facebook, Apple or Google or create your account by giving your 
 ![image](https://github.com/ewapajak17/Writing1/assets/144762179/bbf0a77d-160d-4474-9633-352bcc8568f8)
 
 6. Choose the option with the OLX shipment if you want the product to be sent to you.
-7. Choose the option without an OLX shipment if you want to collect the item personally.
+7. Choose the option without an OLX shipment if you want to collect the product personally.
 7. When you click the option with the OLX shipment, you will see two delivery options: **Orlen Paczka** and **Paczkomat InPost**.
-8. Check either of them and fill in your personal details below such as: first name, last name, e-mail address and telephone number.
+8. Choose either of them and fill in your personal details below such as: first name, last name, e-mail address and telephone number.
 9. Click **Dalej** and the window will appear with the collection point. Click the pen icon on the right and choose the collection point from the map.
 10. Check your details appearing on the screen and, if correct, click **Zamawiam i płacę**.
 11. You will be redirected to the PayU service and after choosing your bank, make the money transfer.

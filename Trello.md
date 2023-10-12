@@ -1,12 +1,14 @@
-1. Write https://trello.com/login in the search engine and log in to Trello.
-# How to create a board?
+# How to create a board in Trello?
 
-2. In your workspace click "Create new board" at the bottom of the page.
+1. Log in to Trello at https://trello.com/login.
+2. In your Workspace click "Create new board" at the bottom of the page.
+2a. Alternatively, go to **Your boards** in the left-side menu of your Workspace and click **+**. 
 
 ![image](https://github.com/ewapajak17/OLX-Documentation/assets/144762179/99d67692-a22f-4706-9649-07447a4c68a2)
 
-3. Name your list by writing **Shopping list** in the **Board title**.
-4. Set the background by choosing either a photo or a colour above the **Board title**.
+3. **Create board** window will pop up.
+4. Name your list by writing **Shopping list** in the **Board title**.
+4. Set the background by choosing either a photo or colour above the **Board title**.
 5. Select **Private** from the **Visibility** drop-down list.
 6. Click **Create** and your newly created board will appear.
 

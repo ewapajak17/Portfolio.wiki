@@ -1,14 +1,30 @@
-# How to create a board in Trello?
+# Trello Tutorial
+
+## How to create a board in Trello?
+
+### First option
 
 1. Log in to Trello at https://trello.com/login.
-2. In your Workspace click "Create new board" at the bottom of the page.
-2a. Alternatively, go to **Your boards** in the left-side menu of your Workspace and click **+**. 
+2. In your Workspace go to the bottom of the page and click a grey **Create new board** field.
+3. A Create board window will pop up.
 
-![image](https://github.com/ewapajak17/OLX-Documentation/assets/144762179/99d67692-a22f-4706-9649-07447a4c68a2)
+![image](https://github.com/ewapajak17/Portfolio/assets/144762179/d5592257-c248-412f-86a3-2e61141b36be)
 
-3. **Create board** window will pop up.
 4. Name your list by writing **Shopping list** in the **Board title**.
-4. Set the background by choosing either a photo or colour above the **Board title**.
+4. Set the background by choosing either a photo or colour.
+5. Select **Private** from the **Visibility** drop-down list.
+6. Click **Create** and your newly created board will appear.
+
+### Second option
+
+1. Log in to Trello at https://trello.com/login.
+2. Go to **Your boards** in the left-side menu of your Workspace and click **(+)**. 
+3. A Create board window will pop up.
+
+![image](https://github.com/ewapajak17/Portfolio/assets/144762179/e770f296-12a0-4ee0-8516-3ffebbddaa55)
+
+4. Name your list by writing **Shopping list** in the **Board title**.
+4. Set the background by choosing either a photo or colour.
 5. Select **Private** from the **Visibility** drop-down list.
 6. Click **Create** and your newly created board will appear.
 
@@ -17,7 +33,7 @@
 ### First option
 
 1. Click **Boards** on the left-side menu. 
-2. Click the blue **Invite Workspace members** field on the right side of the screen.
+2. Click the blue **Invite Workspace members** field on the right-side of the screen.
 3. An **Invite to Workspace** window will pop up.
 3. Add an e-mail address of the person you want to invite to your board.
 4. In the field below the e-mail adrress, you may write a few words of invitation or leave the space empty.
@@ -26,7 +42,7 @@
 
 ### Second option
 
-1. Go to your left-side menu, click **plus(+)** next to the **Members** tab.
+1. Go to your left-side menu, click **(+)** next to the **Members** tab.
 2. An **Invite to Workspace** window will pop up.
 3. Add an e-mail of the person you want to invite to your board.
 4. In the field below the e-mail adrress, you may write a few words of invitation or leave the space empty.
@@ -43,14 +59,14 @@
 3. Click on letters **To Do** and change the name to **To Buy**, click on letters **Doing** and change the name to **Bought**, click on letters **Done** and change the name to **Not bought**.
 
 ### Second option
-1. In the left-side menu go to **Your boards** => **Shopping list**.
+1. In the left-side menu of your Workspace go to **Your boards** => **Shopping list**.
 2. You will see your board with three fields called **To Do**, **Doing** and **Done**.
 3. Click on letters **To Do** and change the name to **To Buy**, click on letters **Doing** and change the name to **Bought**, click on letters **Done** and change the name to **Not bought**.
 
 ## How to add cards on your list?
 
-1. Go to your shopping list.
-2. In the **To Buy** list, click **Add a card**.
+1. In the left-side menu of your Workspace go to **Your boards** => **Shopping list**.
+2. In the **To Buy** list, click **+ Add a card**.
 3. Write **Vegetables** and click **Add card**.
 4. In the field below, write **Fruit** and click **Add card**.
 5. Press cross (**X**) to close the empty space below.
@@ -59,7 +75,7 @@
 
 #### Adding a checklist to the Vegetable list
 
-1. Go to the **Shopping list** in your Workspace.
+1. In the left-side menu of your Workspace go to **Your boards** => **Shopping list**.
 2. In the **To Buy** list, click the word **Vegetables**.
 3. A window with the **Vegetables** list will pop up.
 
@@ -74,7 +90,7 @@
 
 #### Adding a checklist to the Fruit list
 
-1. Go to the **Shopping list** in your Workspace.
+1. In the left-side menu of your Workspace go to **Your boards** => **Shopping list**.
 2. In the **To Buy** list, click the word **Fruit**.
 3. A window with the **Fruit** list will pop up.
 4. From the right-side menu, choose **Checklist**.
@@ -86,11 +102,14 @@
 
 ### How to assign the card to the board member?
 
-1. Go to the **Shopping list** in your Workspace.
+1. In the left-side menu of your Workspace go to **Your boards** => **Shopping list**.
 2. Click the **Vegetables** card in your **To Buy** list.
 3. A window with the **Vegetables** card will pop up.
 4. From the right-side menu choose **Members**.
-5. Write the name or e-mail address of the person you want to add in the search field or choose the one from the list Workspace members below.
+5. Write the name or e-mail address of the person you want to add in the search field or choose the one from the Workspace members list below.
+6. Members will appear at the top of your card.
+
+![image](https://github.com/ewapajak17/Portfolio/assets/144762179/42ddd1b5-4234-4d44-bd27-ee5718042063)
 
 ### How to set the date and date reminder?
 

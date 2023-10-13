@@ -56,12 +56,16 @@
 
 1. Scrol down on your main Workspace page and find your board called **Shopping list** at the bottom.
 2. Click **Shopping list** and you will see your board with three fields called **To Do**, **Doing** and **Done**.
-3. Click on letters **To Do** and change the name to **To Buy**, click on letters **Doing** and change the name to **Bought**, click on letters **Done** and change the name to **Not bought**.
+3. Click on letters **To Do** and change the name to **To Buy**.
+4. Click on letters **Doing** and change the name to **Bought**.
+5. Click on letters **Done** and change the name to **Not bought**.
 
 ### Second option
 1. In the left-side menu of your Workspace go to **Your boards** => **Shopping list**.
 2. You will see your board with three fields called **To Do**, **Doing** and **Done**.
-3. Click on letters **To Do** and change the name to **To Buy**, click on letters **Doing** and change the name to **Bought**, click on letters **Done** and change the name to **Not bought**.
+3. Click on letters **To Do** and change the name to **To Buy**.
+4. Click on letters **Doing** and change the name to **Bought**.
+5. Click on letters **Done** and change the name to **Not bought**
 
 ## How to add cards on your list?
 
@@ -109,11 +113,11 @@
 5. Write the name or e-mail address of the person you want to add in the search field or choose the one from the Workspace members list below.
 6. Members will appear at the top of your card.
 
-![image](https://github.com/ewapajak17/Portfolio/assets/144762179/42ddd1b5-4234-4d44-bd27-ee5718042063)
+![image](https://github.com/ewapajak17/Portfolio/assets/144762179/523f615b-5ad4-408c-bdbf-031951443105)
 
 ### How to set the date and date reminder?
 
-1. Go to the **Shopping list** in your Workspace.
+1. In the left-side menu of your Workspace go to **Your boards** => **Shopping list**..
 2. Click the **Vegetables** card in your **To Buy** list.
 3. A window with the **Vegetables** card will pop up.
 4. From the right-side menu choose **Dates**.
@@ -126,7 +130,7 @@
 
 #### First option
 
-1. Go to the **Shopping list** in your Workspace.
+1. In the left-side menu of your Workspace go to **Your boards** => **Shopping list**.
 2. Click the **Vegetables** card in your **To Buy** list.
 3. A window with the **Vegetables** card will pop up.
 4. From the bottom right-side menu entitled **Actions** choose **Move**.
@@ -134,11 +138,10 @@
 7. Click **List** at the bottom and choose **Bought**.
 8. Click **Move**.
 9. Return to the **Shopping list**. Your *Vegetables** card can be seen in your **Bought** list.
-10. You may repeat the sequence of actions for the **Fruit** card.
 
 #### Second option
 
-1. Go to the **Shopping list** in your Workspace.
+1. In the left-side menu of your Workspace go to **Your boards** => **Shopping list**.
 2. Hover the cursor over the **Vegetables** in your **To Buy** list.
 3. A pencil icon will appear to the right of the **Vegetables** word.
 4. Click the pencil icon and a menu will pop up.
@@ -146,7 +149,7 @@
 7. Click **List** at the bottom and choose **Bought**.
 8. Click **Move**.
 9. Return to the **Shopping list**. Your *Vegetables** card can be seen in your **Bought** list.
-10. You may repeat the sequence of actions for the **Fruit** card.
+
 
 
 

@@ -25,11 +25,11 @@ Log in by using Facebook, Apple or Google or create your account by giving your 
 11. Give your mobile phone number (this is optional).
 12. Click **Dodaj ogłoszenie**. You will see 3 options on the screen to get more displays of your offer for additional payment. You may choose one of them by clicking **Zamawiam i płacę** or place your add for free by clicking **Dodaj bez promowania**.
 
-![image](https://github.com/ewapajak17/Writing1/assets/144762179/5308b03d-2624-43d9-ab15-656efda25910)
+![image](https://github.com/ewapajak17/Portfolio/assets/144762179/bd1b31fb-c052-4bc4-a574-c02f4c64ee91)
 
 13. Your add has been added. Click **Zobacz aktywne ogłoszenia** to view your adds.
 
-![image](https://github.com/ewapajak17/Writing1/assets/144762179/0f1c0369-c16b-45eb-a36a-fe3944592c39)
+![image](https://github.com/ewapajak17/Portfolio/assets/144762179/196c5d2b-69f2-41ea-8f6c-b61261230cfb)
 
 
 

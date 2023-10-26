@@ -1,6 +1,6 @@
 # Trello Tutorial
 
-## Create a board in Trello?
+## Create Board
 
 ### First option
 
@@ -34,7 +34,7 @@
 6. Select **Private** from the **Visibility** drop-down list.
 7. Click **Create** and your newly created board appears.
 
-## Invite members to your Workspace?
+## Invite Members to Workspace
 
 ### First option
  
@@ -58,7 +58,7 @@
 5. Click **Send invite**.
 6. You may also click **Copy link** and the link will be copied to your clipboard. Then send the link by pasting it in an e-mail message to the person you want to invite to your board.
 
-## Create lists on your Board
+## Create Lists on Board
 
 ### First option
 
@@ -77,7 +77,7 @@
 3. Click letters **Doing** and change the name to _Bought_.
 4. Click letters **Done** and change the name to _Not bought_.
 
-## Add cards on your list
+## Add Cards on List
 
 1. Go to **Your boards** => **Shopping list**.
 
@@ -88,9 +88,9 @@
 4. In the field below, type _Fruit_ and click **Add card**.
 5. Click cross (**X**) to close the empty space below.
 
-## Add checklists to cards
+## Add Checklists to Cards
 
-### Add a checklist to the Vegetable list
+### Add Checklist to Vegetable List
 
 1. Go to **Your boards** => **Shopping list**.
 2. In the **To Buy** list, click **Vegetables**. A window with the **Vegetables** list opens.
@@ -103,7 +103,7 @@
 7. In the **Add an item** field, type _Cucumber_ and click **Add**.
 8. Click (**X**) to close the window.
 
-### Add a checklist to the Fruit list
+### Add Checklist to Fruit List
 
 1. Go to **Your boards** => **Shopping list**.
 2. In the **To Buy** list, click **Fruit**. A window with the **Fruit** list opens.
@@ -116,7 +116,7 @@
 7. In the **Add an item** field, type _Orange_ and click **Add**.
 8. Click (**X**) to close the window.
 
-## Assign the card to the board member
+## Assign Card to Board Member
 
 1. Go to **Your boards** => **Shopping list**.
 2. Click the **Vegetables** card in your **To Buy** list. A window with the **Vegetables** card opens.
@@ -129,7 +129,7 @@
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/108005ad-5259-4857-b58f-a912c25dbf45)
 
-## Set the date and date reminder
+## Set Date and Date Reminder
 
 1. Go to **Your boards** => **Shopping list**.
 2. Click the **Vegetables** card in your **To Buy** list. A window with the **Vegetables** card opens.
@@ -141,7 +141,7 @@
 6. Set due date reminder in the drop-down list (e.g. None, 1 Day before, 10 minutes before).
 7. Click **Save**.
 
-## Move the card from **To Buy** to **Bought**
+## Move Card from **To Buy** to **Bought**
 
 ### First option
 

@@ -71,15 +71,15 @@
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/db7bfdd6-6a79-4643-8dd3-eafd91d0f4c3)
 
-3. Click letters **To Do** and change the name to _To Buy_.
-4. Click letters **Doing** and change the name to _Bought_.
-5. Click letters **Done** and change the name to _Not bought_.
+3. Click letters **To Do** and type _To Buy_.
+4. Click letters **Doing** and type _Bought_.
+5. Click letters **Done** and type _Not bought_.
 
 ### Second option
 1. Click **Your boards** > **Shopping list**. Your board opens with three fields called **To Do**, **Doing** and **Done**.
-2. Click letters **To Do** and change the name to _To Buy_.
-3. Click letters **Doing** and change the name to _Bought_.
-4. Click letters **Done** and change the name to _Not bought_.
+2. Click letters **To Do** and type _To Buy_.
+3. Click letters **Doing** and type _Bought_.
+4. Click letters **Done** and type _Not bought_.
 
 ## Add Cards on List
 
@@ -98,7 +98,9 @@
 ### Add Checklist to Vegetable List
 
 1. Click **Your boards** > **Shopping list**.
-2. In **To Buy**, click **Vegetables**. A **Vegetables **window opens.
+2. In **To Buy**, click **Vegetables**. 
+
+   √ A **Vegetables **window opens.
 3. Click **Checklist**.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/2942ccab-176c-422e-9fd1-8b5bc8b6f952)

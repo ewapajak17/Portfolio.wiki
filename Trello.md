@@ -5,64 +5,67 @@
 ### First option
 
 1. Log in to Trello at https://trello.com/login.
-2. Go to **Boards**.
+2. Click **Boards**.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/9e3aad0d-5c2e-4814-a2dc-2ebe5626d532)
 
-3. Scrol down and click a grey **Create new board** field. A Create board window opens.
+3. Scrol down and click a grey **Create new board** field. 
+
+   √ A Create board window opens.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/6d995d1e-636c-4f35-b2a1-1d38a583ff45)
 
-5. Name your list by writing _Shopping list_ in the **Board title**.
-6. Set the background by choosing either a photo or colour.
-7. Select **Private** from the **Visibility** drop-down list.
-8. Click **Create** and your newly created board appears.
+5. Type _Shopping list_ in **Board title**.
+6. Select either a photo or colour as background.
+7. Select **Private** from the **Visibility** drop-down.
+8. Click **Create**.
 
 ### Second option
 
 1. Log in to Trello at https://trello.com/login.
-2. Go to **Your boards** and click **(+)**.
+2. In **Your boards** click **(+)**.
 
-![image](https://github.com/ewapajak17/Portfolio/assets/144762179/c2f7971d-6164-477c-8f1a-e8d63e647f7e)
-
-3. A Create board window opens.
+   √ A Create board window opens.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/e770f296-12a0-4ee0-8516-3ffebbddaa55)
 
-4. Name your list by writing _Shopping list_ in the **Board title**.
-5. Set the background by choosing either a photo or colour.
-6. Select **Private** from the **Visibility** drop-down list.
-7. Click **Create** and your newly created board appears.
+4. Type _Shopping list_ in **Board title**.
+5. Select either a photo or colour as background
+6. Select **Private** from the **Visibility** drop-down.
+7. Click **Create**.
 
 ## Invite Members to Workspace
 
 ### First option
  
-1. Click the blue **Invite Workspace members** field. An **Invite to Workspace** window opens.
+1. Click **Invite Workspace members**.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/3b2383e5-a304-4acd-a8f5-bbff81ca3e22)
  
-2. Add an e-mail address of the person you want to invite to your board.
-3. In the field below the e-mail adrress, you may write a few words of invitation or leave the space empty.
+2. Type an e-mail address of the person you want to invite to your board.
+   **Note**: Below the e-mail address, type a few words of invitation or leave the space empty.
 4. Click **Send invite**.
-5. You may also click **Copy link** and the link will be copied to your clipboard. Then send the link by pasting it in an e-mail message to the person you want to invite to your board.
+
+   **Note**: You may also click **Copy link** and paste it in an e-mail message to the person you want to invite to your board.
 
 ### Second option
 
-1. Go to **Members** and click **(+)** next to it. An **Invite to Workspace** window opens.
+1. In **Members** click **(+)**.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/299236b8-c7d3-4d38-b548-2dd4aef48312)
 
-2. Add an e-mail of the person you want to invite to your board.
-4. In the field below the e-mail adrress, you may write a few words of invitation or leave the space empty.
+2. Type an e-mail address of the person you want to invite to your board.
+   
+   **Note**: Below the e-mail address, type a few words of invitation or leave the space empty.
 5. Click **Send invite**.
-6. You may also click **Copy link** and the link will be copied to your clipboard. Then send the link by pasting it in an e-mail message to the person you want to invite to your board.
+   
+   **Note**: You may also click **Copy link** and paste it in an e-mail message to the person you want to invite to your board
 
 ## Create Lists on Board
 
 ### First option
 
-1. Go to **Boards**. 
+1. Click **Boards**. 
 2. Scrol down and click **Shopping list**. Your board opens with three fields called **To Do**, **Doing** and **Done**.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/db7bfdd6-6a79-4643-8dd3-eafd91d0f4c3)
@@ -72,102 +75,125 @@
 6. Click letters **Done** and change the name to _Not bought_.
 
 ### Second option
-1. Go to **Your boards** => **Shopping list**. Your board opens with three fields called **To Do**, **Doing** and **Done**.
+1. Click **Your boards** > **Shopping list**. Your board opens with three fields called **To Do**, **Doing** and **Done**.
 2. Click letters **To Do** and change the name to _To Buy_.
 3. Click letters **Doing** and change the name to _Bought_.
 4. Click letters **Done** and change the name to _Not bought_.
 
 ## Add Cards on List
 
-1. Go to **Your boards** => **Shopping list**.
+1. Click **Your boards** > **Shopping list**.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/cce8eab1-b5e9-45e8-9810-01d6bfa4aa7c)
 
-2. In the **To Buy** list, click **+ Add a card**.
-3. Type _Vegetables_ and click **Add card**.
-4. In the field below, type _Fruit_ and click **Add card**.
-5. Click cross (**X**) to close the empty space below.
+2. In **To Buy**, click **+ Add a card**.
+3. Type _Vegetables_.
+4. Click **Add card**.
+4. Type _Fruit_.
+5. Click (**X**).
 
 ## Add Checklists to Cards
 
 ### Add Checklist to Vegetable List
 
-1. Go to **Your boards** => **Shopping list**.
-2. In the **To Buy** list, click **Vegetables**. A window with the **Vegetables** list opens.
+1. Click **Your boards** > **Shopping list**.
+2. In **To Buy**, click **Vegetables**. A **Vegetables **window opens.
 4. Click **Checklist**.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/2942ccab-176c-422e-9fd1-8b5bc8b6f952)
 
-5. Type _Checklist_ and click **Add**.
-6. In the **Add an item** field, type _Tomato_ and click **Add**.
-7. In the **Add an item** field, type _Cucumber_ and click **Add**.
-8. Click (**X**) to close the window.
+5. Type _Checklist_.
+6. Click **Add**.
+7. In the **Add an item** textbox, type _Tomato_.
+8. Click **Add**.
+9. In the **Add an item** textbox, type _Cucumber_.
+10. Click **Add**.
+11. Click (**X**) to close the window.
 
 ### Add Checklist to Fruit List
 
-1. Go to **Your boards** => **Shopping list**.
-2. In the **To Buy** list, click **Fruit**. A window with the **Fruit** list opens.
+1. Click **Your boards** > **Shopping list**.
+2. In **To Buy**, click **Fruit**. A **Fruit** window opens.
 4. Click **Checklist**.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/c5660610-1087-4273-b784-add59a6499ae)
 
-5. Type **Checklist** and click **Add**.
-6. In the **Add an item** field, type _Apple_ and click **Add**.
-7. In the **Add an item** field, type _Orange_ and click **Add**.
-8. Click (**X**) to close the window.
+5. Type **Checklist**.
+6. Click **Add**.
+7. In the **Add an item** textbox, type _Apple_.
+8. Click **Add**.
+9. In the **Add an item** textbox, type _Orange_.
+10. Click **Add**.
+11. Click (**X**) to close the window.
 
 ## Assign Card to Board Member
 
-1. Go to **Your boards** => **Shopping list**.
-2. Click the **Vegetables** card in your **To Buy** list. A window with the **Vegetables** card opens.
-4. Click **Members**.
+1. Click **Your boards** > **Shopping list**.
+2. Click the **Vegetables** card in the **To Buy** list. 
+
+   √ A **Vegetables** window opens.
+3. Click **Members**.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/28661410-786e-42e3-a82c-d86e2cb1b006)
 
-5. Type the name or e-mail address of the person you want to add in the search field or choose the one from the Workspace members list below.
-6. The members assigned to the card appeara at the top of your card.
+4. Type the name or e-mail address of the person you want to add or choose the person from the Board members list.
+
+   √ The members assigned to the card appears at the top of your card.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/108005ad-5259-4857-b58f-a912c25dbf45)
 
 ## Set Date and Date Reminder
 
-1. Go to **Your boards** => **Shopping list**.
-2. Click the **Vegetables** card in your **To Buy** list. A window with the **Vegetables** card opens.
-4. Click **Dates**. A calendar window opens.
+1. Click **Your boards** > **Shopping list**.
+2. Click the **Vegetables** card in the **To Buy** list.
+
+   √ A **Vegetables** window opens.
+3. Click **Dates**. 
+
+   √ A calendar window opens.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/c7185fce-268c-41e4-b177-ce7b4bf53f19)
 
-5. Set the due date in the calendar and type the time next to the date.
-6. Set due date reminder in the drop-down list (e.g. None, 1 Day before, 10 minutes before).
+5. Set the due date and type the time.
+6. From the **Due date reminder** drop-down, select **1 Day before**.
 7. Click **Save**.
 
 ## Move Card from **To Buy** to **Bought**
 
 ### First option
 
-1. Go to **Your boards** => **Shopping list**.
-2. Click the **Vegetables** card in your **To Buy** list. A window with the **Vegetables** card opens.
-4. Click **Actions** > **Move**. A **Move card** window opens.
+1. Click **Your boards** > **Shopping list**.
+2. Click the **Vegetables** card in the **To Buy** list. 
+
+   √ A **Vegetables** window opens.
+3. In **Actions**, click **Move**.
+
+   √ A **Move card** window opens.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/934610b6-10b8-42f9-b327-1836da57c313)
 
-5. Click **List** > **Bought**.
+5. From the **List** drop-down, select **Bought**.
 6. Click **Move**.
-7. Go to the **Shopping list**. Your *Vegetables** card can be seen in your **Bought** list.
+
+   √ Go to the **Shopping list**. Your **Vegetables** card can be seen in the **Bought** list.
 
 ### Second option
 
-1. Go to **Your boards** => **Shopping list**.
-2. Hover the cursor over the **Vegetables** in your **To Buy** list.
-3. A pencil icon appears.
+1. Click **Your boards** > **Shopping list**.
+2. Hover over the **Vegetables** in the **To Buy** list.
+
+   √ A pencil icon appears.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/e1cdf319-8c85-4fd8-9477-f351cad466bd)
 
-4. Click the pencil icon and a menu opens.
-5. Click **Move**. A **Move card** window opens.
+4. Click the pencil icon.
+5. Click **Move**. 
+
+   √ A **Move card** window opens.
 7. Click **List** > **Bought**.
 8. Click **Move**.
-9. Go to the **Shopping list**. Your Vegetables card can be seen in your **Bought** list.
+
+   √ Go to the **Shopping list**. Your **Vegetables** card can be seen in the **Bought** list.
 
 
 

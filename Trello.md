@@ -43,6 +43,7 @@
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/3b2383e5-a304-4acd-a8f5-bbff81ca3e22)
  
 2. Type an e-mail address of the person you want to invite to your board.
+
    **Note**: Below the e-mail address, type a few words of invitation or leave the space empty.
 3. Click **Send invite**.
 

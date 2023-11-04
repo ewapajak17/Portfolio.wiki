@@ -1,6 +1,6 @@
 # Trello Tutorial
 
-## Create Board
+## Create a Board
 
 ### First option
 

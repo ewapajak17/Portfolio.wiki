@@ -7,7 +7,7 @@
 # Get started with OLX
 OLX is a buying and selling platform which enables you to put new or used products on sale for free and find products you want to buy in a variety of categories.
 ## Create an Account
-Log in by using Facebook, Apple or Google or create your account by typing your e-mail address and password.
+1. Log in by using Facebook, Apple or Google or create your account by typing your e-mail address and password.
 ## Add an Offer
 1. In the toolbar, click **Dodaj ogłoszenie**.
 2. Type the title of your product or service. Be as much specific as possible.
@@ -40,31 +40,37 @@ Log in by using Facebook, Apple or Google or create your account by typing your 
 
 ## Buy Things
 
+### Find the Product
+
 1. Type the name of the product you want to buy in the search field.
 2. Fill in the field with a location icon.
 3. Click **Search**.
 
-   **Note:** A list with searched products opens.
+   **Note:** A list with products opens.
 4. Click one of the offers.
 5. Click **Kup**.
    **Note:**: You will see two options of purchase: with an OLX shipment and without an OLX shipment.
 
 ![image](https://github.com/ewapajak17/Writing1/assets/144762179/bbf0a77d-160d-4474-9633-352bcc8568f8)
 
-6. Check **Kup z przesyłką OLX**.
-7. Click **Dalej**.
-8. Check **Orlen Paczka** or **Paczkomat InPost**.
-9. Click **Wybierz punkt**.
+### Choose the Collection Point
+
+1. Check **Kup z przesyłką OLX**.
+2. Click **Dalej**.
+3. Check **Orlen Paczka** or **Paczkomat InPost**.
+4. Click **Wybierz punkt**.
 
    **Note:** A window with a map of collection points opens.
-10. In the search textbox, type the location of your collection point (or select the location from the list or from the map).
-11. Click **Wybierz**.
-12. Fill in your personal details: first name, last name, e-mail address and telephone number.
-13. Click **Dalej**.
-14. Click **Zamawiam i płacę**.
+5. In the search textbox, type the location of your collection point (or select the location from the list or from the map).
+6. Click **Wybierz**.
+7. Fill in your personal details: first name, last name, e-mail address and telephone number.
+8. Click **Dalej**.
+
+### Pay for the Product
+1. Click **Zamawiam i płacę**.
 
    **Note:** A PayU window opens.
-15. Select your bank and make the money transfer.
+2. Select your bank and make the money transfer.
 
 ## View your Purchase
 

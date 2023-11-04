@@ -1,7 +1,8 @@
-1. [Get Started with OLX](#Get-started-with-OLX)
-2. [Create an Account](#Create-an-account)
-3. [Add an Offer](#Add-an-offer)
-4. [Buy Things](#Buy-things)
+1. [Get Started with OLX](#Get-Started-with-OLX)
+2. [Create an Account](#Create-an-Account)
+3. [Add an Offer](#Add-an-Offer)
+4. [Buy Things](#Buy-Things)
+5. [View your Purchase](#View-your-Purchase)
 
 # Get started with OLX
 OLX is a buying and selling platform which enables you to put new or used products on sale for free and find products you want to buy in a variety of categories.
@@ -37,7 +38,7 @@ Log in by using Facebook, Apple or Google or create your account by typing your 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/196c5d2b-69f2-41ea-8f6c-b61261230cfb)
 
 
-## Buy things
+## Buy Things
 
 1. Type the name of the product you want to buy in the search field.
 2. Fill in the field with a location icon.
@@ -64,9 +65,11 @@ Log in by using Facebook, Apple or Google or create your account by typing your 
 
    **Note:** A PayU window opens.
 15. Select your bank and make the money transfer.
- 
 
-When the money transfer is completed, you may view the status of your purchase on the main page by hovering over **Moje konto** tab and choosing **Twoje przesyłki** from the drop-down list.
+## View your Purchase
+
+1. Hover over **Moje konto**
+2. Select **Twoje przesyłki** from the drop-down.
 
 
 

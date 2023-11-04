@@ -5,7 +5,7 @@
 5. [View your Purchase](#View-your-Purchase)
  
 
-# Get started with OLX
+# Get Started with OLX
 OLX is a buying and selling platform which enables you to put new or used products on sale for free and find products you want to buy in a variety of categories.
 ## Create an Account
 1. Log in at https://www.olx.pl/.

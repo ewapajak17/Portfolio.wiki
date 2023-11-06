@@ -1,14 +1,15 @@
 1. [Get Started with Trello](#Get-Started-with-Trello)
-2. [Create a Board](##Create-a-Board)
-3. [Invite Members to Workspace](##Invite-Members-to-Workspace)
-4. [Create Lists on Board](##Create-Lists-on-Board)
-5. [Add Cards to List](##Add-Cards-to-List)
-6. [Add Checklists to Cards](##Add-Checklists-to-Cards)
-7. [Assign Card to Board Member](##Assign-Card-to-Board-Member)
-8. [Set Date and Date Reminder](##Set-Date-and-Date-Reminder)
-9. [Move Card from **To Buy** to **Bought**](##Move-Card-from-**To-Buy**-to-**Bought**)
+2. [Create a Board](#Create-a-Board)
+3. [Invite Members to Workspace](#Invite-Members-to-Workspace)
+4. [Create Lists on Board](#Create-Lists-on-Board)
+5. [Add Cards to List](#Add-Cards-to-List)
+6. [Add Checklists to Cards](#Add-Checklists-to-Cards)
+7. [Assign Card to Board Member](#Assign-Card-to-Board-Member)
+8. [Set Date and Date Reminder](#Set-Date-and-Date-Reminder)
+9. [Move Card from **To Buy** to **Bought**](#Move-Card-from-**To-Buy**-to-**Bought**)
 
 # Get Started with Trello
+Trello is a visual work management tool that you may use to manage your shopping effectively. These instructions cover the steps to create a shopping list with cards and checklists, assign cards to members and set dates. This tool will enable you to keep your shopping list in one place and save your time.
 
 ## Create a Board
 

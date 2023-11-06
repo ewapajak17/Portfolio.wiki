@@ -1,4 +1,14 @@
-# Trello Tutorial
+1. [Get Started with Trello](#Get-Started-with-Trello)
+2. [Create a Board](##Create-a-Board)
+3. [Invite Members to Workspace](##Invite-Members-to-Workspace)
+4. [Create Lists on Board](##Create-Lists-on-Board)
+5. [Add Cards to List](##Add-Cards-to-List)
+6. [Add Checklists to Cards](##Add-Checklists-to-Cards)
+7. [Assign Card to Board Member](##Assign-Card-to-Board-Member)
+8. [Set Date and Date Reminder](##Set-Date-and-Date-Reminder)
+9. [Move Card from **To Buy** to **Bought**](##Move-Card-from-**To-Buy**-to-**Bought**)
+
+# Get Started with Trello
 
 ## Create a Board
 
@@ -81,7 +91,7 @@
 3. Click letters **Doing** and type _Bought_.
 4. Click letters **Done** and type _Not bought_.
 
-## Add Cards on List
+## Add Cards to List
 
 1. Click **Your boards** > **Shopping list**.
 

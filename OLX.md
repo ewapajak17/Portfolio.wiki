@@ -19,23 +19,21 @@ OLX is a buying and selling platform which enables you to put new or used produc
 
    **Note:** You may add up to 8 photos depicting your product.
 5. In **Opis**, describe your product with at least 32 characters.
-6. Click one of the options: **Cena**, **Za darmo** or **Zamienię**.
-7. If you click **Cena**, type your price in the Polish zloty.
+6. Click **Cena** and type your price in the Polish zloty.
 8. From **Stan** dropdown, select **Używane** for used or **Nowe** for new products.
 9. Click **Przesyłka OLX**.
 10. Choose the size of the shipment.
 
 ![image](https://github.com/ewapajak17/Writing1/assets/144762179/f91576ea-940b-4b08-9503-d3c82fa3dcab)
 
-10. Type your location, for example Warszawa, Białołęka.
-11. Type your mobile phone number (optional).
-12. Click **Dodaj ogłoszenie**. 
-
-   **Note:** You will see 3 options on the screen to get more displays of your offer for additional payment. Select one of them by clicking **Zamawiam i płacę** or place your offer for free by clicking **Dodaj bez promowania**.
+11. Type your location, for example Warszawa, Białołęka.
+12. Type your mobile phone number (optional).
+13. Click **Dodaj ogłoszenie**.
+14. Click **Dodaj bez promowania**.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/bd1b31fb-c052-4bc4-a574-c02f4c64ee91)
 
-13. Click **Zobacz aktywne ogłoszenia** to view your adds.
+15. Click **Zobacz aktywne ogłoszenia** to view your adds.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/196c5d2b-69f2-41ea-8f6c-b61261230cfb)
 

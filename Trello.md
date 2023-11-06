@@ -23,7 +23,7 @@
 ### Second option
 
 1. Log in to Trello at https://trello.com/login.
-2. In **Your boards** click **(+)**.
+2. In **Your boards**, click **(+)**.
 
    √ A Create board window opens.
 
@@ -51,7 +51,7 @@
 
 ### Second option
 
-1. In **Members** click **(+)**.
+1. In **Members**, click **(+)**.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/299236b8-c7d3-4d38-b548-2dd4aef48312)
 
@@ -60,7 +60,7 @@
    **Note**: Below the e-mail address, type a few words of invitation or leave the space empty.
 3. Click **Send invite**.
    
-   **Note**: You may also click **Copy link** and paste it in an e-mail message to the person you want to invite to your board
+   **Note**: You may also click **Copy link** and paste it in an e-mail message to the person you want to invite to your board.
 
 ## Create Lists on Board
 

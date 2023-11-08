@@ -6,7 +6,7 @@
 6. [Add Checklists to Cards](#Add-Checklists-to-Cards)
 7. [Assign Card to Board Member](#Assign-Card-to-Board-Member)
 8. [Set Date and Date Reminder](#Set-Date-and-Date-Reminder)
-9. [Move Card from **To Buy** to **Bought**](#Move-Card-from-**To-Buy**-to-**Bought**)
+9. [Move Card from To Buy to Bought](#Move-Card-from-To-Buy-to-Bought)
 
 # Get Started with Trello
 Trello is a visual work management tool that you may use to manage your shopping effectively. These instructions cover the steps to create a shopping list with cards and checklists, assign cards to members and set dates. This tool will enable you to keep your shopping list in one place and save your time.
@@ -152,7 +152,7 @@ Trello is a visual work management tool that you may use to manage your shopping
 
 4. Type the name or e-mail address of the person you want to add or choose the person from the Board members list.
 
-   √ The members assigned to the card appears at the top of your card.
+   √ The members assigned to the card appear at the top of your card.
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/108005ad-5259-4857-b58f-a912c25dbf45)
 
@@ -172,7 +172,7 @@ Trello is a visual work management tool that you may use to manage your shopping
 5. From the **Due date reminder** drop-down, select **1 Day before**.
 6. Click **Save**.
 
-## Move Card from **To Buy** to **Bought**
+## Move Card from To Buy to Bought
 
 ### First option
 

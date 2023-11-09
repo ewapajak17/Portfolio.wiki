@@ -41,15 +41,28 @@
    √ A **New** window opens.
 2. Double click **Topics**.
 3. Click **Task**.
-4. In the **Title**, type the title.
+4. In the **Title**, type _the title_.
 5. Click **Create**.
 
 ## Reference the Topic from the DITA Map
 
 1. In the bottom navigation bar, click **DITA Maps Manager**.
-2. Right click **Training-Map-1** on the left-side menu.
+2. Right-click **Training-Map-1** on the left-side menu.
 3. In the drop-down, hover over **Apend child**.
 4. Click **Reference to the currently edited file**.
 5. Click **Insert and close**.
 6. Click the **Save** icon (or press Ctrl+S).
+
+## Transform the DITA XML into Deliverable Input Format
+
+1. In the bottom navigation bar, click **DITA Maps Manager**.
+2. In the left-side navigation bar, click the **Configure Transformation Scenario** icon.
+
+   √ A **Configure Transformation Scenario** window opens.
+3. Select the **DITA Map PDF - based on HTML5 & CSS** check box.
+4. Click **Apply Associated (1)**.
+
+    √ A PDF version opens in a separate window.
+
+    Note: Click the **Apply Transformation Scenario** icon to get the PDF version.
 

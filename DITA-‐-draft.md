@@ -49,9 +49,11 @@
 1. In the bottom navigation bar, click **DITA Maps Manager**.
 2. Right-click **Training-Map-1** on the left-side menu.
 3. In the drop-down, hover over **Apend child**.
-4. Click **Reference to the currently edited file**.
-5. Click **Insert and close**.
-6. Click the **Save** icon (or press Ctrl+S).
+4. Click **Reference**.
+5. In the **Reference Type** drop-down, select **Topic Reference**.
+6. In **Target**, select the name of your topic from the list.
+7. Click **Insert and close**.
+8. Click the **Save** icon (or press Ctrl+S).
 
 ## Transform the DITA XML into Deliverable Input Format
 

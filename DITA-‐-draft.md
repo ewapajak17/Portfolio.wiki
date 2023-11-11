@@ -85,6 +85,29 @@
 
 ## Configure Oxygen XML Author to use profiling
 
+### Profiling a DITA Map
+
+1. In DITA Maps Manager, right-click the map you want to profile.
+2. Click **Edit Properties**.
+3. Click **Profiling**.
+4. In **Audience**, check **expert**.
+
+   √ The map will be relevant for expert users.
+5. Click **OK**.
+
+### Profiling a Topic
+
+1. In DITA Maps Manager, right-click the topic you want to profile.
+2. Click **Edit Properties**.
+3. Click **Profiling**.
+4. In **Audience**, check **novice**.
+
+   √ The topic will be relevant for novice users.
+
+
+
+
+
 1. Click the topic you want to edit in the top list.
 2. Click the **Profiling/Conditional Text** icon.
 3. From the drop-down, click **Show Profiling Colors and Styles**.
@@ -98,7 +121,15 @@
 
    √ A **Preferences** window opens.
 9. Click **Colors and Styles**.
-10. Click **OK**.
+10. Click **Automatic Styling**.
+11. Click **OK**.
+12. Triple-click the selected element of the topic.
+13. Right-click the marked element.
+14. Click **Edit Profiling Attributes**.
+
+   √ An **Edit Profiling Attributes** window opens.
+15. In **Audience**, check **Expert**.
+16. Click **OK**.
 
 
 

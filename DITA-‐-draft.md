@@ -68,3 +68,7 @@
 
     Note: Click the **Apply Transformation Scenario** icon to get the PDF version.
 
+## Add a Map Reference
+
+1. 
+

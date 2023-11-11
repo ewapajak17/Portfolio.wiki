@@ -77,11 +77,29 @@
 5. In the drop-down, hover over **Append child**.
 6. Click **Map Reference**.
 
-   √ An "Insert Map Reference" window opens.
+   √ An **Insert Map Reference** window opens.
 7. Select **Reusable Topic**.
 8. Click **Insert and close**.
 
    √ You will see the structure of your map in DITA Maps Manager. Drag and drop to change the order.
+
+## Configure Oxygen XML Author to use profiling
+
+1. Click the topic you want to edit in the top list.
+2. Click the **Profiling/Conditional Text** icon.
+3. From the drop-down, click **Show Profiling Colors and Styles**.
+
+   √ A **Show Profiling Colors and Styles** window opens.
+4. Click **Close**.
+5. Click the **Profiling/Conditional Text** icon.
+6. From the drop-down, click **Show Profiling Attributes**.
+7. From the drop-down, click **Show excluded content**.
+8. From the drop-down, click **Profile Settings**.
+
+   √ A **Preferences** window opens.
+9. Click **Colors and Styles**.
+10. Click **OK**.
+
 
 
 

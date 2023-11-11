@@ -44,7 +44,7 @@
 4. In the **Title**, type _the title_.
 5. Click **Create**.
 
-## Reference the Topic from the DITA Map
+## Reference the Topic from the Map
 
 1. In the bottom navigation bar, click **DITA Maps Manager**.
 2. Right-click **Training-Map-1** on the left-side menu.
@@ -68,7 +68,21 @@
 
     Note: Click the **Apply Transformation Scenario** icon to get the PDF version.
 
-## Add a Map Reference
+## Reference a Map
 
-1. 
+1. Go to [Create a DITA Map](#Create-a-DITA-Map), follow the steps and name the map as _Reusable Map_.
+2. Go to [Create a Topic](#Create-a-Topic), follow the steps and name the topic as _Reusable Topic.
+3. Go to [Reference the Topic from the Map](#Reference-the-Topic-from-the-Map).
+4. Right-click **Training-Map-1** on the left-side menu.
+5. In the drop-down, hover over **Append child**.
+6. Click **Map Reference**.
+
+   √ An "Insert Map Reference" window opens.
+7. Select **Reusable Topic**.
+8. Click **Insert and close**.
+
+   √ You will see the structure of your map in DITA Maps Manager. Drag and drop to change the order.
+
+
+
 

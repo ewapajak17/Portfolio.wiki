@@ -104,7 +104,7 @@
 11. Click **Automatic Styling**.
 12. Click **OK**.
 
-### Profiling a DITA Map
+### Profile a DITA Map
 
 **Note**: Make sure you have adjusted the settings first. Go to [Adjust Settings](#Adjust-Settings)
 
@@ -116,7 +116,7 @@
    √ The map will be relevant for expert users.
 5. Click **OK**.
 
-### Profiling a Topic
+### Profile a Topic
 
 **Note**: Make sure you have adjusted the settings first. Go to [Adjust Settings](#Adjust-Settings)
 
@@ -127,7 +127,7 @@
 
    √ The topic will be relevant for novice users.
 
-### Profiling a Topic Item
+### Profile a Topic Item
 
 **Note**: Make sure you have adjusted the settings first. Go to [Adjust Settings](#Adjust-Settings)
 
@@ -136,8 +136,19 @@
 3. Click **Edit Profiling Attributes**.
 
    √ An **Edit Profiling Attributes** window opens.
-4. In **Audience**, check **Expert**.
+4. In **Audience**, check **expert**.
 5. Click **OK**.
+
+### Profile a Table Row
+
+1. Click the selected table row on the left.
+2. Right-click the marked row.
+3. Click **Edit Profiling Attributes**.
+
+   √ An **Edit Profiling Attributes** window opens.
+4. In **Audience**, check **expert** or **novice**.
+
+   **Note**: Click the **Text** view on the bottom to check whether the row is assigned a novice or expert audience. Do not profile a single cell but you may profile the content of the cell, eg. the paragraph inside a cell.
 
 
 

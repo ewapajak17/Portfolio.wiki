@@ -83,7 +83,26 @@
 
    √ You will see the structure of your map in DITA Maps Manager. Drag and drop to change the order.
 
-## Configure Oxygen XML Author to use profiling
+## Configure Oxygen XML Author to Use Profiling
+
+### Adjust Settings
+
+1. Click the topic you want to edit in the top list.
+2. Click the **Profiling/Conditional Text** icon.
+3. From the drop-down, click **Show Profiling Colors and Styles**.
+
+   √ A **Show Profiling Colors and Styles** window opens.
+4. Click **Close**.
+5. Click the **Profiling/Conditional Text** icon.
+6. From the drop-down, click **Show Profiling Attributes**.
+7. From the drop-down, click **Show excluded content**.
+8. From the drop-down, click **Profile Settings**.
+
+   √ A **Preferences** window opens.
+9. Click **Colors and Styles**.
+10. In **Defined Attributes Value**, click and mark 10 lines on the list.
+11. Click **Automatic Styling**.
+12. Click **OK**.
 
 ### Profiling a DITA Map
 
@@ -104,32 +123,18 @@
 
    √ The topic will be relevant for novice users.
 
+### Profiling a Topic Item
 
-
-
-
-1. Click the topic you want to edit in the top list.
-2. Click the **Profiling/Conditional Text** icon.
-3. From the drop-down, click **Show Profiling Colors and Styles**.
-
-   √ A **Show Profiling Colors and Styles** window opens.
-4. Click **Close**.
-5. Click the **Profiling/Conditional Text** icon.
-6. From the drop-down, click **Show Profiling Attributes**.
-7. From the drop-down, click **Show excluded content**.
-8. From the drop-down, click **Profile Settings**.
-
-   √ A **Preferences** window opens.
-9. Click **Colors and Styles**.
-10. Click **Automatic Styling**.
-11. Click **OK**.
-12. Triple-click the selected element of the topic.
-13. Right-click the marked element.
-14. Click **Edit Profiling Attributes**.
+1. Triple-click the selected element of the topic.
+2. Right-click the marked element.
+3. Click **Edit Profiling Attributes**.
 
    √ An **Edit Profiling Attributes** window opens.
-15. In **Audience**, check **Expert**.
-16. Click **OK**.
+4. In **Audience**, check **Expert**.
+5. Click **OK**.
+
+
+
 
 
 

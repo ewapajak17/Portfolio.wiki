@@ -106,6 +106,8 @@
 
 ### Profiling a DITA Map
 
+**Note**: Make sure you have adjusted the settings first. Go to [Adjust Settings](#Adjust-Settings)
+
 1. In DITA Maps Manager, right-click the map you want to profile.
 2. Click **Edit Properties**.
 3. Click **Profiling**.
@@ -116,6 +118,8 @@
 
 ### Profiling a Topic
 
+**Note**: Make sure you have adjusted the settings first. Go to [Adjust Settings](#Adjust-Settings)
+
 1. In DITA Maps Manager, right-click the topic you want to profile.
 2. Click **Edit Properties**.
 3. Click **Profiling**.
@@ -124,6 +128,8 @@
    √ The topic will be relevant for novice users.
 
 ### Profiling a Topic Item
+
+**Note**: Make sure you have adjusted the settings first. Go to [Adjust Settings](#Adjust-Settings)
 
 1. Triple-click the selected element of the topic.
 2. Right-click the marked element.

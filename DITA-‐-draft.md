@@ -1,4 +1,4 @@
-## Install DITA
+## Install Oxygen XML Author
 
 1. Go to https://www.oxygenxml.com/.
 2. From the **Products** drop-down, select **XML Oxygen Author**.

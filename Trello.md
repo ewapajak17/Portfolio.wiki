@@ -9,7 +9,7 @@
 9. [Move Card from To Buy to Bought](#Move-Card-from-To-Buy-to-Bought)
 
 # Get Started with Trello
-Trello is a visual work management tool that you may use to manage your shopping effectively. These instructions cover the steps to create a shopping list with cards and checklists, assign cards to members and set dates. This tool will enable you to keep your shopping list in one place and save your time.
+Trello is a visual work management tool used to manage the shopping effectively. These instructions cover the steps to create a shopping list with cards and checklists, assign cards to members and set dates. This tool will enable keeping the shopping list in one place and save time.
 
 ## Create a Board
 

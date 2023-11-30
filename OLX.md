@@ -6,18 +6,25 @@
  
 
 # Get Started with OLX
-OLX is a buying and selling platform which enables you to put new or used products on sale for free and find products you want to buy in a variety of categories.
+
+OLX is a buying and selling platform for putting new or used products on sale and buying products in a variety of categories.
+
 ## Create an Account
 1. Log in at https://www.olx.pl/.
 2. Type your e-mail address and password.
+
 ## Add an Offer
+
 1. In the toolbar, click **Dodaj ogłoszenie**.
 2. Type the title of your product or service.
 3. Select one of the categories from the drop-down.
+
 ![image](https://github.com/ewapajak17/Writing1/assets/144762179/bc357d85-3e9c-42d5-938d-f692d0e7c3a1)
+
 4. Click **Dodaj zdjęcie** and select photo(s) from your computer. 
 
    **Note:** You may add up to 8 photos depicting your product.
+
 5. In **Opis**, describe your product with at least 32 characters.
 6. Click **Cena** and type your price in the Polish zloty.
 7. From **Stan** dropdown, select **Używane** for used or **Nowe** for new products.
@@ -37,7 +44,6 @@ OLX is a buying and selling platform which enables you to put new or used produc
 
 ![image](https://github.com/ewapajak17/Portfolio/assets/144762179/196c5d2b-69f2-41ea-8f6c-b61261230cfb)
 
-
 ## Buy a Product
 
 ### Find a Product
@@ -47,6 +53,7 @@ OLX is a buying and selling platform which enables you to put new or used produc
 3. Click **Search**.
 
    **Note:** A list with products opens.
+
 4. Click one of the offers.
 5. Click **Kup**.
 
@@ -62,15 +69,18 @@ OLX is a buying and selling platform which enables you to put new or used produc
 4. Click **Wybierz punkt**.
 
    **Note:** A window with a map of collection points opens.
+
 5. In the search textbox, type the location of your collection point (or select the location from the list or from the map).
 6. Click **Wybierz**.
 7. Fill in your personal details: first name, last name, e-mail address and telephone number.
 8. Click **Dalej**.
 
 ### Pay for the Product
+
 1. Click **Zamawiam i płacę**.
 
    **Note:** A PayU window opens.
+
 2. Select your bank and make the money transfer.
 
 ## View your Purchase
